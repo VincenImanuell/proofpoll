@@ -15,7 +15,7 @@
     "@proofpoll/sdk": "workspace:*",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.26.0",
+    "react-router-dom": "^7.17.0",
     "viem": "^2.21.0"
   },
   "devDependencies": {
