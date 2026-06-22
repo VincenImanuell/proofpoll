@@ -39,7 +39,7 @@
     "gen:abi": "node scripts/gen-abi.mjs"
   },
   "dependencies": {
-    "viem": "^2.21.0"
+    "viem": "^2.53.1"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
